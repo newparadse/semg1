@@ -160,7 +160,7 @@ docker run -d -p 80:3000 bkimminich/juice-shop
 gcloud compute instances create-with-container owasp-juice-shop-app --container-image bkimminich/juice-shop
 ```
 
-3. Create a firewall rule that allows inbound traffic to port 3000
+3. Create a firewall rule that allows inbound traffic to port 3000.
 
 ```
 gcloud compute firewall-rules create juice-rule --allow tcp:3000
